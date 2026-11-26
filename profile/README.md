@@ -1,14 +1,21 @@
+<a href="https://hablamusic.github.io/"><img src="https://raw.githubusercontent.com/hablamusic/hablamusic.github.io/main/assets/social-preview.jpg" alt="HablaMusic open-source DJ tools: BPM and key finder, Camelot wheel, AI DJ prompts" width="1280" height="640"></a>
+
 # HablaMusic: free, open DJ tools
 
-[HablaMusic](https://hablamusic.com/?utm_source=github&utm_medium=org&utm_campaign=profile) is an AI music generator with free in-browser DJ tools, in English, Spanish and Brazilian Portuguese. These repositories are the open-source side: small, zero-dependency tools and data you can run yourself.
+[HablaMusic](https://hablamusic.com/?utm_source=github&utm_medium=org&utm_campaign=profile) is an AI music generator with free DJ tools in English, Spanish and Brazilian Portuguese. These repositories are the open-source side: small, zero-dependency tools you can **try in your browser in one click**, or run yourself with one command.
 
-| Repository | What it does | Online version |
-|---|---|---|
-| [bpm-key-finder](https://github.com/hablamusic/bpm-key-finder) | BPM, musical key and Camelot code for audio files and whole DJ folders (Node CLI + JS) | [BPM and key finder](https://hablamusic.com/dj-tools/bpm-key-finder?utm_source=github&utm_medium=org&utm_campaign=profile) |
-| [camelot-wheel](https://github.com/hablamusic/camelot-wheel) | Camelot / Open Key converter, compatible keys, mashup checker, harmonic set planner | [Camelot wheel guide](https://hablamusic.com/learn/harmonic-mixing-camelot-wheel?utm_source=github&utm_medium=org&utm_campaign=profile) |
-| [awesome-ai-dj-prompts](https://github.com/hablamusic/awesome-ai-dj-prompts) | AI music prompts for DJ intros, outros and remix beds (reggaeton, dembow, cumbia, corridos, house...) | [DJ mashup prompts](https://hablamusic.com/learn/dj-mashup-prompts?utm_source=github&utm_medium=org&utm_campaign=profile) |
+| Tool | What it does | Try it free (no install) | Run it yourself |
+|---|---|---|---|
+| [bpm-key-finder](https://github.com/hablamusic/bpm-key-finder) | BPM, musical key and Camelot code for any track or a whole DJ folder | [Open in browser](https://hablamusic.github.io/bpm-key-finder/) | `npx github:hablamusic/bpm-key-finder ~/Music` |
+| [camelot-wheel](https://github.com/hablamusic/camelot-wheel) | Interactive Camelot wheel: compatible keys, key converter, mashup checker, set planner | [Open in browser](https://hablamusic.github.io/camelot-wheel/) | `npx github:hablamusic/camelot-wheel Am` |
+| [awesome-ai-dj-prompts](https://github.com/hablamusic/awesome-ai-dj-prompts) | Copy-paste AI music prompts for DJ intros, outros and remix beds, with BPM, key and audio examples | [Browse prompts](https://hablamusic.github.io/awesome-ai-dj-prompts/) | `npx skills add hablamusic/awesome-ai-dj-prompts` |
 
-**Español:** herramientas gratis para DJ: [detector de BPM y tonalidad](https://hablamusic.com/es/dj-tools/bpm-key-finder?utm_source=github&utm_medium=org&utm_campaign=profile), rueda Camelot y prompts de IA para reggaetón, dembow y cumbia.
-**Português:** ferramentas grátis para DJ: [detector de BPM e tom](https://hablamusic.com/pt/dj-tools/bpm-key-finder?utm_source=github&utm_medium=org&utm_campaign=profile), roda Camelot e prompts de IA.
+New to this? Start with the browser links: drop in a song, see its BPM and key, then find which tracks mix with it. Nothing is uploaded; analysis runs on your device.
 
+**Español:** herramientas gratis para DJ, directo en el navegador: [detector de BPM y tonalidad](https://hablamusic.github.io/bpm-key-finder/es/), [rueda Camelot](https://hablamusic.github.io/camelot-wheel/es/) y [prompts de IA para DJ](https://hablamusic.github.io/awesome-ai-dj-prompts/es/) (reggaetón, dembow, cumbia, corridos).
+**Português:** ferramentas grátis para DJ no navegador: [detector de BPM e tom](https://hablamusic.github.io/bpm-key-finder/pt/), [roda Camelot](https://hablamusic.github.io/camelot-wheel/pt/) e [prompts de IA para DJ](https://hablamusic.github.io/awesome-ai-dj-prompts/pt/).
+
+More tools online: [all HablaMusic DJ tools](https://hablamusic.com/dj-tools?utm_source=github&utm_medium=org&utm_campaign=profile) · [project hub](https://hablamusic.github.io/)
+
+**Author:** Vlad Yasinski · [roimobi.com](https://www.roimobi.com/?utm_source=github&utm_medium=org&utm_campaign=profile) · [LinkedIn](https://www.linkedin.com/in/vlad-yasinski-ua5er/)
 Contact: support@hablamusic.com
